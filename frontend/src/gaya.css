@@ -1,0 +1,26 @@
+:root {
+  --utama: #1b7482;
+  --utama-gelap: #125561;
+  --bs-link-color-rgb: 18, 85, 97;
+  --bs-link-hover-color-rgb: 12, 60, 69;
+}
+body { background: #f5f8f9; color: #23333a; }
+#root { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; }
+h2 { font-size: 1.3rem; font-weight: 700; margin: 1.75rem 0 .75rem; }
+.btn-primary {
+  --bs-btn-bg: var(--utama); --bs-btn-border-color: var(--utama);
+  --bs-btn-hover-bg: var(--utama-gelap); --bs-btn-hover-border-color: var(--utama-gelap);
+  --bs-btn-active-bg: var(--utama-gelap); --bs-btn-disabled-bg: var(--utama); --bs-btn-disabled-border-color: var(--utama);
+}
+.kepala { background: var(--utama); }
+.kepala .nav-link, .kepala .merek { color: #fff; }
+.kepala .merek { font-size: 1.3rem; font-weight: 700; text-decoration: none; }
+.kepala .nav-link { padding: .5rem .75rem; border-radius: .375rem; }
+.kepala .nav-link:hover, .kepala .nav-link.active { background: var(--utama-gelap); }
+.kaki { background: #e3ecee; font-size: .9rem; }
+.kartu { background: #fff; border: 1px solid #d5e0e3; border-radius: .5rem; padding: 1.25rem; }
+.sempit { max-width: 760px; }
+.kecil { max-width: 460px; }
+.angka { font-size: 2rem; font-weight: 700; display: block; }

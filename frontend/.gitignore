@@ -1,0 +1,10 @@
+# Paket dan hasil build
+node_modules/
+dist/
+
+# Pengaturan lokal
+.env
+.env.local
+
+# Log
+*.log

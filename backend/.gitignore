@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Rahasia dan pengaturan lokal
+.env
+.env.example
+
+# Hasil collectstatic
+staticfiles/
